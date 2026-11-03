@@ -1,5 +1,5 @@
 ---
 category: 'experiences section'
-title: 'All Companies'
-subtitle: 'Professional Experience'
+title: 'Resume'
+subtitle: 'Experience & Contributions'
 ---

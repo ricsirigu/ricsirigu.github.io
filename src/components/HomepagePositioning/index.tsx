@@ -56,6 +56,14 @@ const HomepagePositioning: React.FC = () => (
             </li>
           ))}
         </Styled.Steps>
+        <Styled.RiskLens>
+          The second-order SQL injection case in{' '}
+          <a href="/blog/secure-by-design-hamster-wheel-of-pain/">
+            Secure by Design: Escaping the Hamster Wheel of Pain
+          </a>{' '}
+          shows why a finding can point to deeper assumptions or architectural problems.
+          Fixing the query is only part of the question: why was it possible to write it that way?
+        </Styled.RiskLens>
       </Container>
     </Styled.Model>
   </>

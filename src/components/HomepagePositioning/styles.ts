@@ -61,6 +61,11 @@ export const RiskLens = styled.p`
   color: #4a5568;
   font-size: 0.875rem;
   line-height: 1.6;
+
+  a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
 `;
 
 export const Arrow = styled.span`
