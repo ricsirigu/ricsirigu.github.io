@@ -13,6 +13,10 @@ export const MainNavItem = styled.a`
   ${tw`relative text-indigo-900 border-b border-transparent hover:text-indigo-900 ml-0 sm:ml-8 mt-3 sm:mt-0`};
   width: max-content;
 
+  @media (min-width: 640px) {
+    margin-left: 1rem;
+  }
+
   &.active {
     ${tw`border-teal-400`};
   }

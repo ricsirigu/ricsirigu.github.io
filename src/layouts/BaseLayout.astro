@@ -6,7 +6,7 @@ import 'assets/styles/global.css';
 import { getImage } from 'astro:assets';
 import authorImage from '../assets/images/riccardo-sirigu.webp';
 
-import { siteMetadata } from 'lib/site';
+import { securityEngineeringProfile, siteMetadata } from 'lib/site';
 
 interface BlogMetadata {
   date: string;
@@ -76,7 +76,7 @@ const graph: Record<string, unknown>[] = [
     '@id': personId,
     name: siteMetadata.author,
     url: `${siteMetadata.siteUrl}/about/`,
-    description: professionalProfile?.description ?? siteMetadata.description,
+    description: securityEngineeringProfile.description,
     image: {
       '@type': 'ImageObject',
       url: defaultImage,
@@ -89,7 +89,7 @@ const graph: Record<string, unknown>[] = [
       name: siteMetadata.organization.name,
       url: siteMetadata.organization.url,
     },
-    knowsAbout: professionalProfile?.knowsAbout ?? siteMetadata.knowsAbout,
+    knowsAbout: securityEngineeringProfile.knowsAbout,
     sameAs,
   },
   {

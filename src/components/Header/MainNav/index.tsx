@@ -17,6 +17,10 @@ const mainNavItems: MainNavItem[] = [
     slug: '/expertise/'
   },
   {
+    title: 'Contributions',
+    slug: '/speaking-contributions/'
+  },
+  {
     title: 'Resume',
     slug: '/resume/'
   },

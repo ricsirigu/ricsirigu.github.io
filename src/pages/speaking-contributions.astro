@@ -1,6 +1,7 @@
 ---
 import AuthorityPage from 'components/AuthorityPage';
 import BaseLayout from 'layouts/BaseLayout.astro';
+import { securityEngineeringProfile } from 'lib/site';
 import { collectStyles } from 'lib/collectStyles';
 
 const props = {
@@ -85,6 +86,7 @@ const styledStyleTags = collectStyles(AuthorityPage, props);
 ---
 
 <BaseLayout
+  professionalProfile={securityEngineeringProfile}
   title="Cybersecurity Contributions and Speaking"
   description="Selected cybersecurity standards, OWASP, technical education and speaking contributions by Riccardo Sirigu."
   pageType="CollectionPage"

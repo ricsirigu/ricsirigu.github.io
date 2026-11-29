@@ -30,7 +30,7 @@ export const siteMetadata = {
   }
 } as const;
 
-// Opt in on current positioning pages; protected articles and Resume retain siteMetadata.
+// Shared Person identity; page-specific metadata remains independent.
 export const securityEngineeringProfile = {
   description:
     'Riccardo Sirigu is a CISSP and Offensive Security Director at Abissi. His work in security engineering and assurance is grounded in software engineering, offensive security and product security.',

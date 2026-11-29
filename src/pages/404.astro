@@ -1,12 +1,14 @@
 ---
 import NotFoundPage from 'react-pages/NotFoundPage';
 import BaseLayout from 'layouts/BaseLayout.astro';
+import { securityEngineeringProfile } from 'lib/site';
 import { collectStyles } from 'lib/collectStyles';
 
 const styledStyleTags = collectStyles(NotFoundPage, {});
 ---
 
 <BaseLayout
+  professionalProfile={securityEngineeringProfile}
   title="Page not found"
   description="The requested page could not be found."
   noindex

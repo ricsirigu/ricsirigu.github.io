@@ -21,7 +21,7 @@ export const GET: APIRoute = async () => {
 
   const body = `# Riccardo Sirigu
 
-> Riccardo Sirigu is a CISSP and Offensive Security Director whose work in Security Engineering & Assurance is grounded in software engineering, offensive security and product security. Automated verification, formal methods and agentic systems are research interests, distinct from established professional experience.
+> Riccardo Sirigu is a CISSP and Offensive Security Director whose work in Security Engineering & Assurance is grounded in software engineering, offensive security and product security. Automated verification, formal methods and agentic systems are research interests.
 
 The canonical website is ${siteMetadata.siteUrl}. Content may be used for search and reference. Automated training access is governed by robots.txt.
 

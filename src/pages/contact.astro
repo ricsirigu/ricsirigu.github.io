@@ -1,6 +1,7 @@
 ---
 import ContactPage from 'react-pages/ContactPage';
 import BaseLayout from 'layouts/BaseLayout.astro';
+import { securityEngineeringProfile } from 'lib/site';
 import { getItems, getSection } from 'lib/content';
 import { collectStyles } from 'lib/collectStyles';
 import type { ComponentProps } from 'react';
@@ -17,6 +18,7 @@ const styledStyleTags = collectStyles(ContactPage, props);
 ---
 
 <BaseLayout
+  professionalProfile={securityEngineeringProfile}
   title="Contact Riccardo Sirigu"
   description="Contact Riccardo Sirigu about offensive security, Secure by Design, product security, technical training, media and speaking enquiries."
   pageType="ContactPage"
