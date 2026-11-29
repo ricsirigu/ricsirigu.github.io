@@ -26,6 +26,7 @@ interface Props {
   noindex?: boolean;
   pageType?: 'CollectionPage' | 'ContactPage' | 'ProfilePage' | 'WebPage';
   seoTitle?: string;
+  professionalProfile?: { description: string; knowsAbout: readonly string[] };
   styledStyleTags: string;
   title: string;
 }
@@ -38,6 +39,7 @@ const {
   noindex = false,
   pageType = 'WebPage',
   seoTitle,
+  professionalProfile,
   styledStyleTags,
   title,
 } = Astro.props;
@@ -65,7 +67,7 @@ const graph: Record<string, unknown>[] = [
     '@id': websiteId,
     url: `${siteMetadata.siteUrl}/`,
     name: siteMetadata.title,
-    description: siteMetadata.description,
+    description: professionalProfile?.description ?? siteMetadata.description,
     inLanguage: 'en',
     publisher: { '@id': personId },
   },
@@ -74,7 +76,7 @@ const graph: Record<string, unknown>[] = [
     '@id': personId,
     name: siteMetadata.author,
     url: `${siteMetadata.siteUrl}/about/`,
-    description: siteMetadata.description,
+    description: professionalProfile?.description ?? siteMetadata.description,
     image: {
       '@type': 'ImageObject',
       url: defaultImage,
@@ -87,7 +89,7 @@ const graph: Record<string, unknown>[] = [
       name: siteMetadata.organization.name,
       url: siteMetadata.organization.url,
     },
-    knowsAbout: siteMetadata.knowsAbout,
+    knowsAbout: professionalProfile?.knowsAbout ?? siteMetadata.knowsAbout,
     sameAs,
   },
   {

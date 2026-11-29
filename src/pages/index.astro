@@ -1,6 +1,7 @@
 ---
 import IndexPage from 'react-pages/IndexPage';
 import BaseLayout from 'layouts/BaseLayout.astro';
+import { securityEngineeringProfile } from 'lib/site';
 import { getItems, getSection } from 'lib/content';
 import { collectStyles } from 'lib/collectStyles';
 import type { ComponentProps } from 'react';
@@ -18,8 +19,9 @@ const styledStyleTags = collectStyles(IndexPage, props);
 ---
 
 <BaseLayout
-  title="Riccardo Sirigu — Attack-Informed Security Engineering"
-  description="I study how real attacks succeed and turn those lessons into better security engineering and more resilient systems. Riccardo Sirigu."
+  professionalProfile={securityEngineeringProfile}
+  title="Riccardo Sirigu | Security Engineering & Assurance"
+  description="Security engineering and assurance grounded in software engineering. Riccardo Sirigu connects architecture, offensive security, product security and evidence."
   pageType="ProfilePage"
   styledStyleTags={styledStyleTags}
 >

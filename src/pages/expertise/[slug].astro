@@ -1,6 +1,7 @@
 ---
 import AuthorityPage from 'components/AuthorityPage';
 import BaseLayout from 'layouts/BaseLayout.astro';
+import { securityEngineeringProfile } from 'lib/site';
 import { collectStyles } from 'lib/collectStyles';
 import { expertisePages } from 'lib/authority';
 
@@ -23,6 +24,7 @@ const styledStyleTags = collectStyles(AuthorityPage, props);
 ---
 
 <BaseLayout
+  professionalProfile={securityEngineeringProfile}
   title={page.title}
   description={page.description}
   pageType="WebPage"

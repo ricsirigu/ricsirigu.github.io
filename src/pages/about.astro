@@ -1,15 +1,16 @@
 ---
 import AuthorityPage from 'components/AuthorityPage';
 import BaseLayout from 'layouts/BaseLayout.astro';
+import { securityEngineeringProfile } from 'lib/site';
 import { collectStyles } from 'lib/collectStyles';
 
 const props = {
   currentPath: '/about/',
   breadcrumbs: [],
   eyebrow: 'About',
-  title: 'Riccardo Sirigu — Offensive Security and Secure-by-Design',
+  title: 'Riccardo Sirigu | Security Engineering & Assurance',
   summary:
-    'Riccardo Sirigu is a CISSP and Offensive Security Director at Abissi with more than 15 years of experience across software engineering and cybersecurity. His work connects real-world attack evidence, product architecture and European cybersecurity regulation.',
+    'Riccardo Sirigu is a CISSP and Offensive Security Director at Abissi with more than 15 years of experience across software engineering and cybersecurity. He started by designing and developing software systems. That background is the foundation of his work in security engineering and assurance.',
   highlights: [
     {
       href: 'https://www.abissi.eu/azienda/',
@@ -40,16 +41,16 @@ const props = {
     {
       title: 'Professional focus',
       paragraphs: [
-        "Riccardo's background in software engineering still influences how he approaches cybersecurity. Finding a vulnerability is useful, but understanding which decisions and assumptions made it possible helps prevent the same problem from coming back.",
-        "He works with engineering, product and executive leaders on offensive security, application and product security, Secure by Design, and the practical implications of the Cyber Resilience Act. This includes deciding who owns product risks and how security decisions are made.",
+        "Riccardo began as a software engineer, working on application architectures, backends, microservices and distributed systems. Offensive security added a way to examine how those systems fail and which design assumptions an attacker can violate.",
+        "His work in Application Security, Product Security and technical leadership brings those perspectives together. He works with engineering, product and executive leaders on requirements, architecture, risk decisions and the practical implications of the Cyber Resilience Act. Assurance adds the question of how well the available evidence supports a security claim, and under which conditions.",
         "As Offensive Security Director, he sets the technical direction, develops the team's capabilities and shapes security services, with a focus on engineering quality.",
       ],
     },
     {
       title: 'Areas of expertise',
       bullets: [
-        'Offensive security strategy and systemic risk assessment.',
-        "Secure-by-design architecture and software development practices.",
+        'Software architecture, Secure by Design and secure development practices.',
+        'Offensive security strategy, adversarial analysis and systemic risk assessment.',
         "Application and product security, including secure defaults and shared components.",
         'Cyber Resilience Act readiness and European cybersecurity standards.',
         'Embedded and IoT security, secure updates and software supply-chain risk.',
@@ -60,7 +61,13 @@ const props = {
       title: 'Independent work and contributions',
       paragraphs: [
         'Riccardo contributes to European cybersecurity standardization through CEN/CENELEC JTC 13/WG 9 and to OWASP initiatives, including the GenAI Security Project. He also contributed as an author and instructor to Udacity’s Secure Coding for Embedded Systems course.',
-        "On this site, he writes about cybersecurity, software engineering and European regulation, focusing on what they mean in practice.",
+        "Standardization extends that engineering work by making requirements, principles and practices explicit. On this site, he writes about cybersecurity, software engineering and European regulation, focusing on what they mean in practice.",
+      ],
+    },
+    {
+      title: 'Directions of study',
+      paragraphs: [
+        'He is exploring automated verification, formal methods and continuous assurance for software systems, including those developed or modified by AI agents. These are directions of study, distinct from his established professional experience. The questions concern how to specify properties, constrain changes, assess the independence of verification and keep evidence relevant as systems evolve.',
       ],
     },
   ],
@@ -68,7 +75,7 @@ const props = {
     {
       href: '/expertise/',
       label: 'Explore expertise',
-      description: 'Secure by Design, offensive security and Cyber Resilience Act guidance.',
+      description: 'Software and security engineering, adversarial validation, product security and assurance.',
     },
     {
       href: '/speaking-contributions/',
@@ -91,8 +98,9 @@ const styledStyleTags = collectStyles(AuthorityPage, props);
 ---
 
 <BaseLayout
-  title="About Riccardo Sirigu — Background & Expertise"
-  description="Riccardo Sirigu is a CISSP and Offensive Security Director focused on Secure by Design, product security, application security and the Cyber Resilience Act."
+  professionalProfile={securityEngineeringProfile}
+  title="About Riccardo Sirigu | Security Engineering & Assurance"
+  description="Riccardo Sirigu, CISSP and Offensive Security Director, brings a software engineering background to security engineering, product security and assurance."
   pageType="ProfilePage"
   breadcrumbs={[{ name: 'About', url: '/about/' }]}
   styledStyleTags={styledStyleTags}

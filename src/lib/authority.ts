@@ -26,13 +26,13 @@ export interface ExpertisePageData {
 export const expertisePages: ExpertisePageData[] = [
   {
     slug: 'secure-by-design',
-    heading: "Secure by Design: Fixing the Cause, Not Just the Finding",
+    heading: "Secure by Design: Requirements, Architecture and Development",
     eyebrow: 'Secure by Design',
-    title: 'Secure-by-Design Engineering for Product and Technology Leaders',
+    title: 'Secure by Design | Software & Security Engineering',
     description:
-      'Secure-by-design guidance for engineering leaders: architecture, guardrails, accountability and product risk decisions informed by real-world attacks.',
+      'Secure-by-design engineering grounded in system purpose, security requirements, architecture, assumptions and evidence, with adversarial analysis throughout.',
     summary:
-      "Finding the same vulnerability across several products is a good indication that fixing individual findings is not enough. Secure by Design means changing the architecture, defaults, or development practices that keep making those problems possible.",
+      "What must the system preserve, and what could prevent it from doing so? Secure by Design connects those requirements to architecture, defaults and development practices. Recurring vulnerabilities are one source of evidence about decisions that need to change.",
     highlights: [
       {
         href: '/blog/ai-will-kill-us-all-security-by-design-and-cyber-resilience-act/',
@@ -62,7 +62,7 @@ export const expertisePages: ExpertisePageData[] = [
         title: "What needs to be in place",
         bullets: [
           'Threat modeling tied to real architecture decisions and meaningful system changes.',
-          "Secure defaults and reusable components based on problems we have already seen in assessments and incidents.",
+          "Secure defaults and reusable components that enforce requirements, informed by design analysis, assessments and incidents.",
           'Clear ownership for product risk, security exceptions and legacy remediation.',
           "A way to turn recurring vulnerabilities into platform changes that benefit more than one team.",
           "Measurements that show whether the same problems keep coming back, not just how many tickets have been closed.",
@@ -71,7 +71,7 @@ export const expertisePages: ExpertisePageData[] = [
       {
         title: "What offensive security adds",
         paragraphs: [
-          "An assessment shows how a system fails under realistic attack conditions. If several products rely on the same unsafe assumption, fixing one endpoint leaves the others exposed. Understanding that shared cause helps us decide what to change across products, teams, and future releases.",
+          "An assessment can expose a violated assumption or provide a counterexample to a security claim. If several products share that assumption, fixing one endpoint may leave the others exposed. These results inform engineering decisions, but the absence of a finding does not establish that the requirements are satisfied. We also need to examine dependencies, component interactions and the conditions under which the design is meant to work.",
         ],
       },
     ],
@@ -119,7 +119,7 @@ export const expertisePages: ExpertisePageData[] = [
         title: "From requirements to engineering decisions",
         paragraphs: [
           "The CRA affects decisions made before a product with digital elements is released, as well as obligations that continue after it reaches the market. Risk assessment informs architecture and security controls. Vulnerability handling needs a process that can receive, analyze, and address reports. Technical documentation needs to reflect what was implemented, not just what was planned.",
-          "There is a difference between what the Regulation requires and the technical methods we choose to meet those requirements. Keeping that distinction clear helps teams assign responsibilities and collect evidence of what they have done.",
+          "There is a difference between what the Regulation requires and the technical methods we choose to meet those requirements. Compliance addresses the applicable obligations. Security concerns the product properties, while assurance concerns how well arguments and evidence support confidence in those properties. Keeping those questions separate helps teams understand what their documentation actually demonstrates.",
         ],
       },
       {
@@ -129,7 +129,7 @@ export const expertisePages: ExpertisePageData[] = [
           'Vulnerability handling, coordinated disclosure, remediation and reporting workflows.',
           "Software supply-chain security, dependency management and SBOM-related evidence.",
           'Security update mechanisms and support-period commitments.',
-          'Technical documentation and traceability from risk to implemented control.',
+          'Verification and validation, technical documentation and traceability from risk to requirements, controls and evidence.',
           'Alignment with relevant European and international cybersecurity standards.',
         ],
       },
@@ -159,9 +159,9 @@ export const expertisePages: ExpertisePageData[] = [
     slug: 'offensive-security',
     heading: "Offensive Security: Understanding How and Why Attacks Work",
     eyebrow: 'Offensive Security',
-    title: 'Offensive Security as a Systemic Engineering Feedback Loop',
+    title: 'Offensive Security & Adversarial Validation',
     description:
-      'Offensive security leadership focused on systemic risk, attack-informed engineering and turning assessment evidence into durable product improvements.',
+      'Offensive security and adversarial validation to challenge security assumptions, investigate systemic weaknesses and inform engineering decisions.',
     summary:
       "A useful assessment tells us how an attacker could compromise a system, what made the attack possible, and which risks deserve attention first. The findings matter, but so do the assumptions and design decisions behind them.",
     highlights: [
@@ -205,7 +205,22 @@ export const expertisePages: ExpertisePageData[] = [
         ],
       },
       {
-        title: "Fix the system, not just the ticket",
+        title: 'Attack-to-Resilience for vulnerability analysis',
+        paragraphs: [
+          'I use Attack-to-Resilience to reason from an attack to the assumption it violates, the conditions that allow it and the changes worth making. It is useful for root cause analysis and adversarial validation of security claims. It is one tool within security engineering, not a general process for every security problem.',
+          'An attack can challenge assumptions at any point in engineering. Risk, exposure and impact determine which changes are justified. Testing a change gives evidence within the scope of the test; it cannot establish that every attack path has been removed.',
+        ],
+        bullets: [
+          'Attack: How does the attacker actually succeed?',
+          'Assumption: What did we assume that turned out not to be true?',
+          'System: What in the system allowed that failure to matter?',
+          'Engineer: What should we change?',
+          'Validate: Did we actually break the attack path?',
+          'Resilience: What happens if prevention fails anyway?',
+        ],
+      },
+      {
+        title: "From findings to engineering changes",
         paragraphs: [
           "If the same vulnerability keeps turning up, telling developers to be more careful probably will not solve it. Maybe the framework makes the insecure option too easy, a shared component is missing, or a legacy capability needs to be retired. A safer abstraction, a tested pattern, or an enforceable platform control can change what keeps making the problem possible. Otherwise, we will probably end up closing the same ticket in a different repository.",
         ],
@@ -215,7 +230,7 @@ export const expertisePages: ExpertisePageData[] = [
       {
         href: '/expertise/secure-by-design/',
         label: 'Secure by Design',
-        description: 'Use offensive evidence to improve architecture and engineering defaults.',
+        description: 'Connect security requirements and evidence to architecture and engineering defaults.',
       },
       {
         href: '/contact/',

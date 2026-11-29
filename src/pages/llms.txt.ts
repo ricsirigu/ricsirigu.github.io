@@ -21,16 +21,16 @@ export const GET: APIRoute = async () => {
 
   const body = `# Riccardo Sirigu
 
-> Riccardo Sirigu is a CISSP and Offensive Security Director writing about secure-by-design engineering, product security, European cybersecurity regulation, and software development.
+> Riccardo Sirigu is a CISSP and Offensive Security Director whose work in Security Engineering & Assurance is grounded in software engineering, offensive security and product security. Automated verification, formal methods and agentic systems are research interests, distinct from established professional experience.
 
 The canonical website is ${siteMetadata.siteUrl}. Content may be used for search and reference. Automated training access is governed by robots.txt.
 
 ## Key pages
 
 - [About](${siteMetadata.siteUrl}/about/): Professional profile, expertise and independent references.
-- [Expertise](${siteMetadata.siteUrl}/expertise/): Offensive security, Secure by Design and Cyber Resilience Act hubs.
-- [Secure by Design](${siteMetadata.siteUrl}/expertise/secure-by-design/): Engineering operating models, architecture and guardrails.
-- [Offensive Security](${siteMetadata.siteUrl}/expertise/offensive-security/): Attack-informed systemic risk assessment.
+- [Expertise](${siteMetadata.siteUrl}/expertise/): Software and security engineering, adversarial validation, product security and assurance, standards and research interests.
+- [Secure by Design](${siteMetadata.siteUrl}/expertise/secure-by-design/): Security requirements, architecture, secure development and guardrails.
+- [Offensive Security](${siteMetadata.siteUrl}/expertise/offensive-security/): Adversarial validation and systemic vulnerability analysis, including Attack-to-Resilience.
 - [Cyber Resilience Act](${siteMetadata.siteUrl}/expertise/cyber-resilience-act/): Product security and engineering readiness.
 - [Contributions and speaking](${siteMetadata.siteUrl}/speaking-contributions/): Standards, OWASP and technical education.
 - [Resume](${siteMetadata.siteUrl}/resume/): Experience and education.

@@ -29,3 +29,21 @@ export const siteMetadata = {
     twitter: 'https://twitter.com/ricsirigu'
   }
 } as const;
+
+// Opt in on current positioning pages; protected articles and Resume retain siteMetadata.
+export const securityEngineeringProfile = {
+  description:
+    'Riccardo Sirigu is a CISSP and Offensive Security Director at Abissi. His work in security engineering and assurance is grounded in software engineering, offensive security and product security.',
+  knowsAbout: [
+    'Software Engineering',
+    'Security Engineering',
+    'Security Assurance',
+    'Offensive Security',
+    'Secure by Design',
+    'Application Security',
+    'Product Security',
+    'Cybersecurity Standardization',
+    'Cyber Resilience Act',
+    'Embedded and IoT Security'
+  ]
+} as const;

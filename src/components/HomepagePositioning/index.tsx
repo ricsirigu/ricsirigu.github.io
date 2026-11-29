@@ -5,64 +5,59 @@ import TitleSection from 'components/ui/TitleSection';
 
 import * as Styled from './styles';
 
-const steps = [
-  { title: 'Attack', description: 'How does the attacker actually succeed?' },
-  { title: 'Assumption', description: 'What did we assume that turned out not to be true?' },
-  { title: 'System', description: 'What in the system allowed that failure to matter?' },
-  { title: 'Engineer', description: 'What should we change?' },
-  { title: 'Validate', description: 'Did we actually break the attack path?' },
-  { title: 'Resilience', description: 'What happens if prevention fails anyway?' },
-];
-
 const HomepagePositioning: React.FC = () => (
   <>
     <section aria-label="Core thesis">
       <Container section>
         <TitleSection
           title="The core belief"
-          subtitle="You cannot engineer security effectively if you don’t understand how attackers actually succeed."
+          subtitle="Security is a property to be engineered, not merely a problem to be tested."
         />
         <Styled.Copy>
           <p>
-            Security problems are not just bugs in code. Sometimes an attacker does not need a bug at all.
-            A stolen password, a valid token, excessive privileges, a bad default, or a wrong assumption about what we can trust may be enough.
+            What is the system meant to do? What must it prevent, and under which conditions?
+            These questions help us define security properties and requirements before choosing controls.
+            Architecture, dependencies and interactions matter. Individually secure components can still
+            produce an unsafe result together, even without an attacker.
           </p>
           <p>
-            When that happens, fixing the finding is only part of the job.
-            I want to understand why the attack worked in the first place.
-            What did we assume? What made that assumption dangerous?
-            Then we need to change the system so that the same class of problem is less likely to happen again.
+            Offensive security helps challenge assumptions and find counterexamples.
+            It can inform design, implementation and later changes. We cannot enumerate every attack,
+            and failing to find one does not establish that a system is secure.
           </p>
           <p>
-            But not every possible attack deserves the same attention.
-            I start with attacks that are real, or at least have a credible path to impact, and then look at the actual risk.
-            That is what tells us where to focus our engineering efforts.
+            Engineering turns requirements into mechanisms the system can enforce.
+            Risk helps decide where effort is justified, including how to limit damage and recover
+            when a mechanism fails. As the system or its context changes, we need to revisit those decisions.
           </p>
         </Styled.Copy>
       </Container>
     </section>
-    <Styled.Model aria-label="Attack-to-Resilience model">
+    <Styled.Model aria-label="Security assurance">
       <Container section>
-        <TitleSection title="Attack-to-Resilience model" />
-        <Styled.Steps role="list">
-          {steps.map((step, index) => (
-            <li key={step.title}>
-              <Styled.StepHeading>
-                <span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-                <h3>{step.title}</h3>
-                {index < steps.length - 1 && <Styled.Arrow aria-hidden="true">→</Styled.Arrow>}
-              </Styled.StepHeading>
-              <p>{step.description}</p>
-            </li>
-          ))}
-        </Styled.Steps>
+        <TitleSection title="What supports our confidence?" />
+        <Styled.Copy>
+          <p>
+            If we say that only the owner can read a record, what supports that claim?
+            We need to examine the access rules, their implementation and the evidence from verification
+            and validation. Assurance is the confidence justified by that reasoning and evidence,
+            under stated assumptions.
+          </p>
+          <p>
+            A passing test, a formal proof within a model, or compliance with a standard cannot establish
+            absolute security. We need to know what each result covers, what it leaves open, and whether
+            the evidence still applies after a change.
+          </p>
+        </Styled.Copy>
         <Styled.RiskLens>
-          The second-order SQL injection case in{' '}
+          For vulnerability analysis, I use{' '}
+          <a href="/expertise/offensive-security/">Attack-to-Resilience</a>{' '}
+          to connect an attack to assumptions, root causes and engineering changes.
+          The second-order SQL injection in{' '}
           <a href="/blog/secure-by-design-hamster-wheel-of-pain/">
             Secure by Design: Escaping the Hamster Wheel of Pain
           </a>{' '}
-          shows why a finding can point to deeper assumptions or architectural problems.
-          Fixing the query is only part of the question: why was it possible to write it that way?
+          illustrates that narrower use.
         </Styled.RiskLens>
       </Container>
     </Styled.Model>
